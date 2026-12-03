@@ -60,9 +60,9 @@ a { text-decoration: none; color: inherit; }
 .cover-open:active { transform: translate(1px,1px); box-shadow: 2px 2px 0 rgba(0,0,0,0.3); }
 
 /* ── Notebook shell ──────────────────────────────────── */
-/* Lines at 36 px intervals to match larger recipe font  */
+/* Lines at 44 px intervals to match larger recipe font  */
 #app {
-  max-width: 720px;
+  max-width: 1100px;
   margin: 0 auto;
   min-height: 100dvh;
   background-color: #f7f3e5;
@@ -74,8 +74,8 @@ a { text-decoration: none; color: inherit; }
       transparent 57px
     ),
     repeating-linear-gradient(
-      transparent 0px, transparent 35px,
-      rgba(110,130,200,0.17) 35px, rgba(110,130,200,0.17) 36px
+      transparent 0px, transparent 43px,
+      rgba(110,130,200,0.17) 43px, rgba(110,130,200,0.17) 44px
     );
 }
 
@@ -154,8 +154,8 @@ a { text-decoration: none; color: inherit; }
 .cat-row:active { background: rgba(201,64,64,0.06); }
 .cat-icon  { font-size: 24px; flex: none; }
 .cat-info  { flex: 1; min-width: 0; }
-.cat-hr    { display: block; font-size: 24px; font-weight: 600; color: #2a1e14; line-height: 1.1; }
-.cat-en    { display: block; font-size: 16px; color: rgba(42,30,20,0.42); }
+.cat-hr    { display: block; font-size: 28px; font-weight: 600; color: #2a1e14; line-height: 1.1; }
+.cat-en    { display: block; font-size: 19px; color: rgba(42,30,20,0.42); }
 .cat-count { font-size: 16px; color: rgba(42,30,20,0.36); flex: none; }
 .cat-arrow { font-size: 22px; color: #c94040; flex: none; }
 
@@ -170,8 +170,8 @@ a { text-decoration: none; color: inherit; }
 }
 .recipe-row:active { background: rgba(201,64,64,0.06); }
 .rr-body  { flex: 1; min-width: 0; }
-.rr-hr    { font-size: 22px; font-weight: 600; color: #2a1e14; line-height: 1.15; }
-.rr-en    { font-size: 16px; color: rgba(42,30,20,0.42); }
+.rr-hr    { font-size: 26px; font-weight: 600; color: #2a1e14; line-height: 1.15; }
+.rr-en    { font-size: 19px; color: rgba(42,30,20,0.42); }
 .rr-arrow { font-size: 20px; color: #c94040; flex: none; }
 .list-empty {
   padding: 50px 16px 20px 72px;
@@ -241,10 +241,10 @@ a { text-decoration: none; color: inherit; }
 
 /* Section headings — handwritten underline style */
 .recipe-lbl {
-  font-size: 22px; font-weight: 700; color: #c94040;
+  font-size: 27px; font-weight: 700; color: #c94040;
   margin: 24px 0 0; display: inline-block;
   border-bottom: 1.5px solid rgba(201,64,64,0.4);
-  padding-bottom: 1px; line-height: 36px;
+  padding-bottom: 1px; line-height: 44px;
 }
 
 /* Body text — 36 px line-height matches the ruled grid.
@@ -252,13 +252,13 @@ a { text-decoration: none; color: inherit; }
    than relying on the page-wide grid) so it always lines up with this
    block's own text baselines, regardless of what sits above it. */
 .recipe-body {
-  font-size: 22px; line-height: 36px;
+  font-size: 27px; line-height: 44px;
   color: #2a1e14; white-space: pre-wrap;
   display: block; margin-top: 0;
   background-color: #f7f3e5;
   background-image: repeating-linear-gradient(
-    transparent 0px, transparent 35px,
-    rgba(110,130,200,0.17) 35px, rgba(110,130,200,0.17) 36px
+    transparent 0px, transparent 43px,
+    rgba(110,130,200,0.17) 43px, rgba(110,130,200,0.17) 44px
   );
 }
 
@@ -275,7 +275,7 @@ a { text-decoration: none; color: inherit; }
   width: 100%; background: transparent;
   border: none; border-bottom: 1px solid rgba(201,64,64,0.22);
   padding: 6px 16px 8px 72px;
-  font-size: 22px; color: #2a1e14;
+  font-size: 26px; color: #2a1e14;
   outline: none; resize: none; display: block;
 }
 .form-field:focus { border-bottom-color: #c94040; }
@@ -284,7 +284,7 @@ a { text-decoration: none; color: inherit; }
 .btn-save {
   display: block; width: 100%;
   background: #c94040; color: white;
-  font-size: 22px; font-weight: 700;
+  font-size: 26px; font-weight: 700;
   border: 2px solid rgba(0,0,0,0.1); border-radius: 8px;
   padding: 14px;
   box-shadow: 3px 3px 0 rgba(0,0,0,0.15); text-align: center;
@@ -583,7 +583,7 @@ function seedDefaults() {
 let page     = 'home';
 let catId    = null;
 let recipeId = null;
-let lang     = localStorage.getItem('kuharica.lang') || 'hr';
+let lang     = localStorage.getItem('kuharica.lang') || 'en';
 
 function setLang(l) {
   lang = l;
